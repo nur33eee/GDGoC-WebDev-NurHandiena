@@ -1,0 +1,150 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+        sans-serif;
+    background: 
+        linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+        url("glob bub.jpeg");
+        background-size: 350px;
+    background-position: center;
+    background-attachment: repeat;
+    color: #1e1e1e;
+    margin: 0;
+    padding: 0;
+}
+
+.site-header {
+    background-color: #212646;
+    padding: 1.5rem 1rem;
+    text-align: center;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.site-header h1 {
+    /* margin (luar): margin-bottom 0.5rem, sisi lainnya 0 */
+    margin: 0 0 0.5rem;
+    font-size: 1.8rem;
+    color: #ffffff;
+}
+
+.site-header .tagline {
+    margin: 0;
+    font-size: 1.2rem;
+    color: #f5f5f5;
+}
+
+.container {
+    max-width: 500px;
+    /* Margin auto di sumbu horizontal menempatkan elemen persis ke tengah halaman */
+    margin: 2rem auto;
+    padding: 1rem;
+}
+
+.card {
+    background: white;
+    /* border-radius membuat sudut elemen menjadi membulat */
+    border-radius: 8px;
+    padding: 2rem;
+    margin-bottom: 3rem;
+    /* box-shadow memberi efek bayangan untuk kesan kedalaman (depth) 3D */
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+}
+
+.card h2 {
+    margin-top: 0;
+    font-size: 1.5rem;
+    color: #333333;
+}
+
+main.container .register-section form {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+}
+
+.form-group-inline {
+    flex-direction: row;
+    align-items: center;
+}
+
+label {
+    font-weight: 600;
+    font-size: 0.9rem;
+    color: #555555;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+select {
+    padding: 0.5rem 0.6rem;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+    /* Garis tepi tipis abu-abu */
+    font-size: 0.95rem;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="password"]:focus,
+select:focus {
+    /* outline dinonaktifkan untuk menghilangkan border glow standar bawaan browser... */
+    outline: none;
+    /* lalu diganti dengan styling border biru buatan kita sendiri */
+    border-color: #4285f4;
+    box-shadow: 0 0 0 2px rgba(66, 133, 244, 0.15);
+}
+
+.btn-primary {
+    /* Lebar tombol akan mengikuti lebar isinya, dan terletak di sebelah kiri-atas (flex-start) */
+    align-self: flex-start;
+    background: #383f6f;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    padding: 0.6rem 1.2rem;
+    font-size: 0.95rem;
+    font-weight: 600;
+    /* cursor: pointer membuat ikon mouse berubah menjadi tangan ketika menyentuh tombol */
+    cursor: pointer;
+}
+
+/* Pseudo-class (:hover) aktif saat mouse kursor digerakkan mengambang tepat *di atas* tombol */
+.btn-primary:hover {
+    /* Warna menjadi sedikit lebih gelap (sebagai umpan balik visual bahwa bisa di klik) */
+    background: #49549d;
+}
+
+.message {
+    margin: 0;
+    font-size: 0.85rem;
+}
+
+.message.error {
+    color: #253593;
+    /* Tulisan berwarna merah untuk notifikasi pesan error */
+}
+
+.message.success {
+    color: #4456bc;
+    /* Tulisan berwarna hijau untuk notifikasi info berhasil */
+}
+
+.site-footer {
+    text-align: center;
+    padding: 1rem;
+    font-size: 0.8rem;
+    color: #f5f5f5;
+}

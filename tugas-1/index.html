@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blob Blob - Register</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <h1>Blob Blob</h1>
+        <p class="tagline">
+            Welcome to Blob Blob!
+        </p>
+    </header>
+
+    <!-- konten utama web -->
+    <main class="container">
+        <!-- section buat membagi halaman jd bagian" -->
+        <section class="card">
+            <h2>Register to Blob Blob</h2>
+            <form id="registration-form" class="register-form">
+                <div class="form-group">
+                    <label for="username">Username:</label>
+                    <input type="text" id="username" name="username" placeholder="Enter your fish's name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" placeholder="Enter your fish's email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Password:</label>
+                    <input type="password" id="password" name="password" placeholder="Enter your fish's password" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="level">Life Experience</label>
+                    <select id="level" name="level">
+                        <option value="Single">A Single Fish</option>
+                        <option value="In a Relationship">In a Relationship Fish</option>
+                        <option value="Married">A Married Fish</option>
+                        <option value="Divorced">A Divorced Fish</option>
+                    </select>
+                </div>
+
+                <div class="form-group form-group-inline">
+                    <label for="join-discord">
+                        <!-- type="checkbox" membuat kotak centang -->
+                        <input id="join-discord" name="join-discord" type="checkbox" />
+                        Join Discord server for updates and support
+                    </label>
+                </div>
+
+                <button type="submit" class="btn-primary">
+                    Register
+                </button>
+
+                <p id="error-message" class="message error"></p>
+                <p id="success-message" class="message success"></p>
+            </form>
+        </section>
+
+        <section class="card">
+            <h2>Registered Participants</h2>
+            <!-- Bagian list ini kosong dan akan diisi secara dinamis menggunakan JavaScript -->
+            <ul id="participants-list" class="participants-list">
+                <!-- Filled by JavaScript -->
+            </ul>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; 6767 Blob Blob. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
